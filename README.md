@@ -1,5 +1,7 @@
 # 🔓 claude-max-for-openclaw
 
+**Languages:** [English](./README.md) | [简体中文](./README.zh-CN.md)
+
 > **The Claude Max / Pro subscription doesn't work with OpenClaw.** Anthropic's subscription is bound to the terminal Claude Code CLI — it won't route through OpenClaw's API layer. So heavy OpenClaw users end up paying Anthropic twice (subscription for Claude Code + API credits for OpenClaw), or downgrading OpenClaw to free Gemini / Copilot tier.
 >
 > **This is a 100-line workaround.** Instead of fighting the subscription model, lean into it: run Claude Code normally in tmux under your Max subscription, install this plugin, and OpenClaw can now poke at it over a `⚙️` prefix from any chat channel. Two processes, one thin bridge. Your subscription is fully used, your OpenClaw stays on whatever cheap model you want for routing, and you control both from your phone.
@@ -189,7 +191,7 @@ Tell your agent (via its system prompt, CLAUDE.md, skill, etc.) something like:
 >
 > Keep replies short — the user is reading on their phone.
 
-See [`examples/claude-code-skill.md`](./examples/claude-code-skill.md) for a drop-in Claude Code skill template.
+See [`examples/claude-code-skill.md`](./examples/claude-code-skill.md) for a drop-in Claude Code skill template. Chinese version: [`examples/claude-code-skill.zh-CN.md`](./examples/claude-code-skill.zh-CN.md).
 
 ### Channel label
 
