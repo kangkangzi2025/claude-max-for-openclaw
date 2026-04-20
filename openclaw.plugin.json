@@ -1,0 +1,12 @@
+{
+  "id": "tmux-passthrough",
+  "name": "TMux Passthrough",
+  "version": "1.0.0",
+  "description": "⚙️ Bridge incoming chat messages into tmux sessions — zero-LLM routing.",
+  "entry": "index.js",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "claude-max-for-openclaw",
+  "version": "1.0.0",
+  "description": "🔓 100-line OpenClaw plugin that makes your Claude Max/Pro subscription usable from OpenClaw — by bridging chat messages (WeChat/Telegram/…) into tmux where Claude Code is running. Anthropic won't sell you an OpenClaw API add-on; this is a free workaround.",
+  "type": "module",
+  "main": "index.js",
+  "keywords": [
+    "openclaw",
+    "claude-code",
+    "claude-max",
+    "anthropic",
+    "subscription",
+    "tmux",
+    "chatops",
+    "remote-control",
+    "passthrough",
+    "bridge"
+  ],
+  "license": "MIT",
+  "author": "Enderfga",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Enderfga/claude-max-for-openclaw.git"
+  },
+  "homepage": "https://github.com/Enderfga/claude-max-for-openclaw#readme",
+  "bugs": {
+    "url": "https://github.com/Enderfga/claude-max-for-openclaw/issues"
+  },
+  "openclaw": {
+    "type": "extension"
+  }
+}
